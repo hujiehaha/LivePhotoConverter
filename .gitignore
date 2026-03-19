@@ -27,6 +27,3 @@ Carthage/Build/
 
 # Icon generation temp files
 icon_options/
-
-# Plan file
-PLAN.md
