@@ -1,0 +1,61 @@
+/* Navigation */
+"app.title" = "Live Photo 转换器";
+
+/* Selection Screen */
+"selection.subtitle" = "将任意视频转换为 Live Photo";
+"selection.button" = "选择视频";
+
+/* Loading */
+"loading.video" = "正在加载视频...";
+"loading.thumbnails" = "正在生成缩略图...";
+
+/* Ready to Convert */
+"ready.title" = "视频已就绪";
+"ready.duration" = "时长：%.1f秒";
+
+/* Trimmer */
+"trimmer.title" = "选择时间范围";
+"trimmer.range" = "%.1f秒 – %.1f秒（已选 %.1f秒）";
+
+/* Quality */
+"quality.title" = "画质";
+"quality.low" = "低";
+"quality.medium" = "中";
+"quality.high" = "高";
+"quality.low.subtitle" = "640p · 文件较小";
+"quality.medium.subtitle" = "1080p · 均衡";
+"quality.high.subtitle" = "原始画质 · 最佳质量";
+
+/* Convert */
+"convert.button" = "转换为 Live Photo";
+"convert.cancel" = "取消";
+"convert.converting" = "正在转换...";
+"convert.wait" = "请稍候片刻";
+
+/* Success */
+"success.title" = "已保存到相册";
+"success.subtitle" = "你的 Live Photo 已就绪";
+"success.done" = "完成";
+
+/* Errors */
+"error.title" = "错误";
+"error.ok" = "好的";
+
+/* Permissions */
+"permission.title" = "需要相册权限";
+"permission.message" = "请在设置中允许访问照片图库，以便选择视频和保存 Live Photo。";
+"permission.openSettings" = "打开设置";
+"permission.cancel" = "取消";
+
+/* Key Frame */
+"keyframe.title" = "封面帧";
+"keyframe.time" = "%.1f秒";
+
+/* Errors (LivePhotoService) */
+"error.noVideoTrack" = "所选文件中未找到视频轨道";
+"error.imageExtractionFailed" = "无法从视频中提取静态图像";
+"error.imageWriteFailed" = "无法创建图像文件";
+"error.exportFailed" = "视频导出失败：%@";
+"error.saveFailed" = "保存失败：%@";
+"error.accessDenied" = "照片图库访问被拒绝";
+"error.loadFailed" = "无法加载所选视频";

@@ -1,0 +1,32 @@
+# Xcode
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+xcuserdata/
+*.xcworkspace/
+!*.xcodeproj
+
+# Build
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Dependencies
+Pods/
+Carthage/Build/
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Generated
+*.hmap
+*.moved-aside
+
+# Icon generation temp files
+icon_options/
+
+# Plan file
+PLAN.md

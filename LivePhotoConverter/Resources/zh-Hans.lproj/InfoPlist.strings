@@ -1,0 +1,2 @@
+NSPhotoLibraryUsageDescription = "用于选择视频和将 Live Photo 保存到相册";
+NSPhotoLibraryAddUsageDescription = "用于将转换后的 Live Photo 保存到相册";

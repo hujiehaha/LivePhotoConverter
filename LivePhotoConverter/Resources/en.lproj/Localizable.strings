@@ -1,0 +1,61 @@
+/* Navigation */
+"app.title" = "Live Photo Converter";
+
+/* Selection Screen */
+"selection.subtitle" = "Convert any video to a Live Photo";
+"selection.button" = "Select Video";
+
+/* Loading */
+"loading.video" = "Loading video...";
+"loading.thumbnails" = "Generating thumbnails...";
+
+/* Ready to Convert */
+"ready.title" = "Video Ready";
+"ready.duration" = "Duration: %.1fs";
+
+/* Trimmer */
+"trimmer.title" = "Select Time Range";
+"trimmer.range" = "%.1fs – %.1fs (%.1fs selected)";
+
+/* Quality */
+"quality.title" = "Quality";
+"quality.low" = "Low";
+"quality.medium" = "Medium";
+"quality.high" = "High";
+"quality.low.subtitle" = "640p · Small file";
+"quality.medium.subtitle" = "1080p · Balanced";
+"quality.high.subtitle" = "Original · Best quality";
+
+/* Convert */
+"convert.button" = "Convert to Live Photo";
+"convert.cancel" = "Cancel";
+"convert.converting" = "Converting...";
+"convert.wait" = "This may take a moment";
+
+/* Success */
+"success.title" = "Saved to Photos";
+"success.subtitle" = "Your Live Photo is ready";
+"success.done" = "Done";
+
+/* Errors */
+"error.title" = "Error";
+"error.ok" = "OK";
+
+/* Permissions */
+"permission.title" = "Photo Access Required";
+"permission.message" = "Please allow photo library access in Settings to select videos and save Live Photos.";
+"permission.openSettings" = "Open Settings";
+"permission.cancel" = "Cancel";
+
+/* Key Frame */
+"keyframe.title" = "Cover Frame";
+"keyframe.time" = "%.1fs";
+
+/* Errors (LivePhotoService) */
+"error.noVideoTrack" = "No video track found in the selected file";
+"error.imageExtractionFailed" = "Failed to extract still image from video";
+"error.imageWriteFailed" = "Failed to create image file";
+"error.exportFailed" = "Video export failed: %@";
+"error.saveFailed" = "Failed to save: %@";
+"error.accessDenied" = "Photo library access denied";
+"error.loadFailed" = "Failed to load the selected video";
